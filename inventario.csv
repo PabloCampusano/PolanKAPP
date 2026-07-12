@@ -1,0 +1,11 @@
+id_producto,nombre_producto,categoria,proveedor,stock_disponible,precio_costo
+1,Laptop HP Pavilion,Computadores,HP,45,450000
+2,Mouse Inalambrico Logitech,Perifericos,Logitech,120,15000
+3,Teclado Mecanico Corsair,Perifericos,Corsair,30,85000
+4,Monitor LG 24 Pulgadas,Monitores,LG,60,110000
+5,Auriculares Sony WH-1000XM4,Audio,Sony,25,250000
+6,Webcam Logitech C920,Perifericos,Logitech,80,55000
+7,SSD Samsung 1TB,Almacenamiento,Samsung,200,95000
+8,Memoria RAM Kingston 16GB,Componentes,Kingston,150,45000
+9,Tablet Samsung Galaxy Tab,Tablets,Samsung,40,180000
+10,Impresora Epson EcoTank,Impresoras,Epson,15,130000

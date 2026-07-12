@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1001,
+    "nombre": "Juan",
+    "apellido": "Gonzalez",
+    "correo": "juan.gonzalez@email.com",
+    "ciudad": "Santiago",
+    "region": "Metropolitana",
+    "canal_preferido": "Online",
+    "fecha_registro": "2024-01-15"
+  },
+  {
+    "id": 1002,
+    "nombre": "Maria",
+    "apellido": "Rodriguez",
+    "correo": "maria.rodriguez@email.com",
+    "ciudad": "Valparaiso",
+    "region": "Valparaiso",
+    "canal_preferido": "Tienda Fisica",
+    "fecha_registro": "2024-03-22"
+  },
+  {
+    "id": 1003,
+    "nombre": "Pedro",
+    "apellido": "Lopez",
+    "correo": "pedro.lopez@email.com",
+    "ciudad": "Concepcion",
+    "region": "Biobio",
+    "canal_preferido": "App Movil",
+    "fecha_registro": "2025-06-10"
+  },
+  {
+    "id": 1004,
+    "nombre": "Ana",
+    "apellido": "Martinez",
+    "correo": "ana.martinez@email.com",
+    "ciudad": "Maipu",
+    "region": "Metropolitana",
+    "canal_preferido": "Telefono",
+    "fecha_registro": "2025-11-05"
+  },
+  {
+    "id": 1005,
+    "nombre": "Carlos",
+    "apellido": "Garcia",
+    "correo": "carlos.garcia@email.com",
+    "ciudad": "Providencia",
+    "region": "Metropolitana",
+    "canal_preferido": "Online",
+    "fecha_registro": "2026-02-18"
+  }
+]
